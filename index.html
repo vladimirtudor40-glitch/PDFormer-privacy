@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PDFormer — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 48px 24px 80px;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #1f2937; background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6eaf1; background: #0f1626; } a { color: #2dd4bf; } }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .sub { color: #6b7280; margin: 0 0 24px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  strong { font-weight: 600; }
+  code { background: rgba(125,125,125,.18); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  .pill { display:inline-block; background:#0d9488; color:#fff; font-size:12px; font-weight:600; padding:3px 10px; border-radius:99px; }
+</style>
+</head>
+<body>
+  <span class="pill">PDFormer</span>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Last updated: 25 June 2026</p>
+
+  <p>PDFormer is a browser extension for filling, signing, and editing PDF files. It is built so that <strong>your documents never leave your device</strong>.</p>
+
+  <h2>What we collect</h2>
+  <p><strong>Nothing.</strong> PDFormer has no analytics, no telemetry, and no account system. We do not collect, store, or transmit any personal information, document content, or usage data.</p>
+
+  <h2>How your documents are handled</h2>
+  <ul>
+    <li>Every PDF you open is processed <strong>entirely on your device</strong>, inside your browser.</li>
+    <li>Opening, editing, signing, redaction, OCR, and export all run locally. Your document is <strong>never uploaded</strong> to any server.</li>
+    <li>OCR (making scans searchable) runs on-device using a bundled engine — the text is recognized locally and nothing is sent anywhere.</li>
+  </ul>
+
+  <h2>Local storage</h2>
+  <p>The extension stores a few preferences locally using your browser's <code>chrome.storage.local</code>: your saved signature, your theme choice, and (if purchased) your Pro license. This data stays on your device and is never transmitted to us.</p>
+
+  <h2>The only network connections</h2>
+  <p>PDFormer makes a network request in just two cases, and <strong>neither one ever includes your document</strong>:</p>
+  <ul>
+    <li><strong>Pro activation:</strong> when you activate a Pro license, the extension contacts the license provider (Gumroad) to verify your key. Only the license key is sent.</li>
+    <li><strong>"Paste a link" loading:</strong> if you choose to load a PDF from a web address you paste, the extension fetches that single file from the address you provided. This happens only when you initiate it, and the extension asks for permission for that site at that moment.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>storage</code> — to save your signature, theme, and license locally.</li>
+    <li>Optional host access — requested only at the moment you activate a license (Gumroad) or load a pasted link (that site). Not requested on install and never used to read your browsing.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>We do not sell, rent, or share any data with third parties. The only third party involved is the license provider (Gumroad), and only to verify a Pro purchase you make.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy? Email <a href="mailto:vladimir.abonamente@gmail.com">vladimir.abonamente@gmail.com</a>.</p>
+</body>
+</html>
